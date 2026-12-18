@@ -1,0 +1,15 @@
+name: greeter
+
+on: pull_request
+
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v7
+
+      - name: run check
+        run: ./check.sh
